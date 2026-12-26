@@ -1,0 +1,20 @@
+RibbonPDF uses the following third-party components. Their licenses must be
+distributed together with the program (for example, by the installer).
+
+PDFium (pdfium.dll)
+  Prebuilt binaries: https://github.com/bblanchon/pdfium-binaries
+  License: BSD-3-Clause (PDFium) and the licenses of its bundled libraries
+  (FreeType, libjpeg-turbo, OpenJPEG, libpng, zlib, ICU, lcms and others).
+  License texts: PDFium\LICENSE and the PDFium\licenses folder.
+
+Microsoft Foundation Class Library (MFC), Microsoft Visual C++ libraries
+  Part of Microsoft Visual Studio; linked statically into RibbonPDF.exe.
+  License: Microsoft Visual Studio license terms.
+
+VC-LTL 5 - https://github.com/Chuyu-Team/VC-LTL5
+  Lets the program use the C runtime built into Windows (msvcrt.dll).
+  License: Eclipse Public License 2.0 (EPL-2.0).
+
+YY-Thunks - https://github.com/Chuyu-Team/YY-Thunks
+  Makes newer Windows API functions available on older Windows versions.
+  License: MIT.

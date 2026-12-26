@@ -1,0 +1,17 @@
+# Visual Studio and restored NuGet packages
+/.vs/
+/packages/
+*.vcxproj.user
+*.suo
+*.aps
+
+# Build outputs are at the root. Keep the libraries under PDFium/ tracked.
+/[Dd]ebug/
+/[Rr]elease/
+/[Ww]in32/
+/[Xx]64/
+/installer/*.exe
+
+# Windows Explorer metadata
+Desktop.ini
+Thumbs.db

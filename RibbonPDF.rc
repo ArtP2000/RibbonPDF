@@ -1,0 +1,640 @@
+//Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+#include "verrsrc.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+#ifdef APSTUDIO_INVOKED
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "#include ""verrsrc.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE
+BEGIN
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#include ""res\\RibbonPDF.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""      // Standard components\r\n"
+    "#include ""afxprint.rc""    // printing/print preview resources\r\n"
+    "#if !defined(_AFXDLL)\r\n"
+    "#include ""afxribbon.rc""        // MFC ribbon and control bar resources\r\n"
+    "#endif\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+IDR_MAINFRAME           ICON         "res\\RibbonPDF.ico"
+IDR_PDFDocumentTYPE         ICON         "res\\RibbonPDFDoc.ico"
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_MAIN                BITMAP                  "res\\main.bmp"
+IDB_FILELARGE           BITMAP                  "res\\file_large.bmp"
+IDB_FILESMALL           BITMAP                  "res\\file_small.bmp"
+IDB_HOME_LARGE           BITMAP                  "res\\home_large.bmp"
+IDB_HOME_SMALL           BITMAP                  "res\\home_small.bmp"
+IDB_COMMENT_LARGE        BITMAP                  "res\\comment_large.bmp"
+IDB_COMMENT_SMALL        BITMAP                  "res\\comment_small.bmp"
+IDB_BUTTONS             BITMAP                  "res\\buttons.bmp"
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "&File"
+    BEGIN
+        MENUITEM "&Open...\tCtrl+O",            ID_FILE_OPEN
+        MENUITEM "Save &As...\tCtrl+Shift+S",   ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "P&roperties...",              ID_FILE_PROPERTIES
+        MENUITEM "Attach&ments...",             ID_FILE_ATTACHMENTS
+        MENUITEM SEPARATOR
+        MENUITEM "&Print...\tCtrl+P",           ID_FILE_PRINT
+        MENUITEM "Print C&urrent Page...",      ID_FILE_PRINT_CURRENT
+        MENUITEM "&Fit to Paper",               ID_FILE_PRINT_FIT
+        MENUITEM "Ac&tual Size",                ID_FILE_PRINT_ACTUAL
+        MENUITEM "Print Pre&view",              ID_FILE_PRINT_PREVIEW
+        MENUITEM "P&rint Setup...",             ID_FILE_PRINT_SETUP
+        MENUITEM SEPARATOR
+        MENUITEM "Recent File",                 ID_FILE_MRU_FILE1,GRAYED
+        MENUITEM SEPARATOR
+        MENUITEM "E&xit",                       ID_APP_EXIT
+    END
+    POPUP "&Edit"
+    BEGIN
+        MENUITEM "&Copy\tCtrl+C",               ID_EDIT_COPY
+        MENUITEM "Select &All\tCtrl+A",         ID_EDIT_SELECT_ALL
+        MENUITEM SEPARATOR
+        MENUITEM "&Find...\tCtrl+F",            ID_EDIT_FIND
+        MENUITEM "Find &Next\tF3",              ID_EDIT_FIND_NEXT
+        MENUITEM "Find Pre&vious\tShift+F3",    ID_EDIT_FIND_PREV
+    END
+    POPUP "&Tools"
+    BEGIN
+        MENUITEM "&Highlight",                  ID_ANNOT_HIGHLIGHT
+        MENUITEM "&Underline",                  ID_ANNOT_UNDERLINE
+        MENUITEM "&Strikeout",                  ID_ANNOT_STRIKEOUT
+        MENUITEM "Add &Note",                   ID_ANNOT_NOTE
+        MENUITEM "Add &Text",                   ID_ANNOT_ADD_TEXT
+        MENUITEM SEPARATOR
+        MENUITEM "&Delete\tDel",                ID_ANNOT_DELETE
+    END
+    POPUP "&View"
+    BEGIN
+        MENUITEM "&Single Page",                ID_VIEW_SINGLE_PAGE
+        MENUITEM "&Continuous",                 ID_VIEW_CONTINUOUS
+        MENUITEM "&Two Pages",                  ID_VIEW_TWO_PAGES
+        MENUITEM "F&ull Screen\tF11",           ID_VIEW_FULLSCREEN
+        MENUITEM SEPARATOR
+        MENUITEM "&First Page",                 ID_VIEW_FIRST_PAGE
+        MENUITEM "&Previous Page",              ID_VIEW_PREV_PAGE
+        MENUITEM "&Next Page",                  ID_VIEW_NEXT_PAGE
+        MENUITEM "&Last Page",                  ID_VIEW_LAST_PAGE
+        MENUITEM SEPARATOR
+        MENUITEM "Zoom &In\tCtrl++",            ID_VIEW_ZOOM_IN
+        MENUITEM "Zoom &Out\tCtrl+-",           ID_VIEW_ZOOM_OUT
+        MENUITEM "&Actual Size\tCtrl+0",        ID_VIEW_ZOOM_ACTUAL
+        MENUITEM "Fit &Width",                  ID_VIEW_FIT_WIDTH
+        MENUITEM "Fit &Page",                   ID_VIEW_FIT_PAGE
+        MENUITEM SEPARATOR
+        MENUITEM "Rotate &Left",                ID_VIEW_ROTATE_LEFT
+        MENUITEM "Rotate &Right",               ID_VIEW_ROTATE_RIGHT
+        MENUITEM SEPARATOR
+        MENUITEM "Na&vigation Pane",            ID_VIEW_NAVIGATION_PANE
+        MENUITEM "&Status Bar",                 ID_VIEW_STATUS_BAR
+        MENUITEM SEPARATOR
+        MENUITEM "Smooth S&crolling",           ID_VIEW_SMOOTH_SCROLLING
+        MENUITEM "Smooth &Zoom",                ID_VIEW_SMOOTH_ZOOM
+        MENUITEM "Ni&ght Mode",                 ID_VIEW_NIGHT_MODE
+        MENUITEM "Fast &Rendering",             ID_VIEW_FAST_RENDERING
+    END
+    POPUP "&Help"
+    BEGIN
+        MENUITEM "&About RibbonPDF...",          ID_APP_ABOUT
+    END
+END
+
+
+
+IDR_POPUP_EDIT MENU
+BEGIN
+	POPUP "Edit"
+	BEGIN
+		MENUITEM "&Copy\tCtrl+C",           ID_EDIT_COPY
+		MENUITEM "Select &All\tCtrl+A",     ID_EDIT_SELECT_ALL
+		MENUITEM SEPARATOR
+		MENUITEM "&Highlight",              ID_ANNOT_HIGHLIGHT
+		MENUITEM "&Underline",              ID_ANNOT_UNDERLINE
+		MENUITEM "&Strikeout",              ID_ANNOT_STRIKEOUT
+		MENUITEM "&Delete\tDel",            ID_ANNOT_DELETE
+		MENUITEM SEPARATOR
+		MENUITEM "Zoom &In\tCtrl++",        ID_VIEW_ZOOM_IN
+		MENUITEM "Zoom &Out\tCtrl+-",       ID_VIEW_ZOOM_OUT
+    END
+END
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS
+BEGIN
+    "O",            ID_FILE_OPEN,           VIRTKEY,CONTROL
+    "P",            ID_FILE_PRINT,          VIRTKEY,CONTROL
+	"C",            ID_EDIT_COPY,           VIRTKEY,CONTROL
+	"A",            ID_EDIT_SELECT_ALL,     VIRTKEY,CONTROL
+	"F",            ID_EDIT_FIND,           VIRTKEY,CONTROL
+    "S",            ID_FILE_SAVE_AS,        VIRTKEY,CONTROL,SHIFT
+    VK_F3,          ID_EDIT_FIND_NEXT,      VIRTKEY
+    VK_F3,          ID_EDIT_FIND_PREV,      VIRTKEY,SHIFT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY,CONTROL
+    VK_OEM_PLUS,    ID_VIEW_ZOOM_IN,        VIRTKEY,CONTROL
+    VK_ADD,         ID_VIEW_ZOOM_IN,        VIRTKEY,CONTROL
+    VK_OEM_MINUS,   ID_VIEW_ZOOM_OUT,       VIRTKEY,CONTROL
+    VK_SUBTRACT,    ID_VIEW_ZOOM_OUT,       VIRTKEY,CONTROL
+    "0",            ID_VIEW_ZOOM_ACTUAL,    VIRTKEY,CONTROL
+    VK_F11,         ID_VIEW_FULLSCREEN,     VIRTKEY
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY
+    VK_F6,          ID_PREV_PANE,           VIRTKEY,SHIFT
+END
+
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 250, 108
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About RibbonPDF"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,14,14,21,20
+    LTEXT           "RibbonPDF",IDC_ABOUT_VERSION,42,14,200,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2026 ArtP2000",IDC_STATIC,42,26,200,8
+    LTEXT           "This program is distributed under the MIT License (see LICENSE.txt). It is provided ""AS IS"", without warranty of any kind.",IDC_STATIC,42,42,200,26
+    LTEXT           "Uses PDFium (BSD license).",IDC_STATIC,42,72,200,8
+    DEFPUSHBUTTON   "OK",IDOK,193,87,50,14,WS_GROUP
+END
+
+IDD_PASSWORD DIALOGEX 0, 0, 220, 76
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Password Required"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "This document is password protected. Enter the password to open it:",IDC_PASSWORD_PROMPT,7,7,206,16
+    EDITTEXT        IDC_PASSWORD,7,27,206,14,ES_PASSWORD | ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "OK",IDOK,109,55,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,163,55,50,14
+END
+
+IDD_PROPERTIES DIALOGEX 0, 0, 300, 230
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Document Properties"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    CONTROL         "",IDC_PROPERTY_LIST,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,7,7,286,197
+    DEFPUSHBUTTON   "OK",IDOK,243,209,50,14
+END
+
+IDD_ATTACHMENTS DIALOGEX 0, 0, 280, 170
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Attachments"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    CONTROL         "",IDC_ATTACHMENT_LIST,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP,7,7,266,137
+    PUSHBUTTON      "&Save As...",IDC_SAVE_ATTACHMENT,7,149,60,14
+    DEFPUSHBUTTON   "Close",IDOK,223,149,50,14
+END
+
+IDD_NOTE DIALOGEX 0, 0, 240, 150
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Note"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    LTEXT           "",IDC_NOTE_INFO,7,7,226,8,SS_NOPREFIX | SS_ENDELLIPSIS
+    EDITTEXT        IDC_NOTE_TEXT,7,19,226,105,ES_MULTILINE | ES_AUTOVSCROLL | ES_WANTRETURN | WS_VSCROLL
+    PUSHBUTTON      "&Delete",IDC_DELETE_NOTE,7,129,50,14
+    DEFPUSHBUTTON   "OK",IDOK,129,129,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,183,129,50,14
+END
+
+IDD_PRINT_LAYOUT DIALOGEX 0, 0, 270, 214
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_CAPTION
+CAPTION "Layout"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    GROUPBOX        "Pages on a sheet",IDC_STATIC,7,7,256,128
+    CONTROL         "&One page per sheet:",IDC_PL_SINGLE,"Button",BS_AUTORADIOBUTTON | WS_GROUP | WS_TABSTOP,15,21,120,10
+    COMBOBOX        IDC_PL_SCALE,140,19,115,60,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "&Multiple pages per sheet",IDC_PL_MULTIPLE,"Button",BS_AUTORADIOBUTTON,15,39,240,10
+    LTEXT           "Pages per sheet:",IDC_PL_PERSHEET_LABEL,27,55,108,8
+    COMBOBOX        IDC_PL_PERSHEET,140,53,50,80,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Page order:",IDC_PL_ORDER_LABEL,27,71,108,8
+    COMBOBOX        IDC_PL_ORDER,140,69,115,60,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Print page &borders",IDC_PL_BORDERS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,27,86,228,10
+    CONTROL         "B&ooklet",IDC_PL_BOOKLET,"Button",BS_AUTORADIOBUTTON,15,103,240,10
+    LTEXT           "Booklets per sheet:",IDC_PL_BOOKLETS_LABEL,27,119,108,8
+    COMBOBOX        IDC_PL_BOOKLETS,140,117,50,60,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    GROUPBOX        "Two-sided printing",IDC_STATIC,7,141,256,66,WS_GROUP
+    COMBOBOX        IDC_PL_DUPLEX,15,155,240,60,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Booklets are always printed on both sides. If the printer cannot do that, RibbonPDF asks you to turn the sheets over.",IDC_STATIC,15,172,240,16
+    CONTROL         "Back sides in &reverse order (when turning by hand)",IDC_PL_REVERSE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,15,191,240,10
+END
+
+IDD_ADD_TEXT DIALOGEX 0, 0, 260, 150
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Text"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    EDITTEXT        IDC_TEXT_EDIT,7,7,246,70,ES_MULTILINE | ES_AUTOVSCROLL | ES_WANTRETURN | WS_VSCROLL
+    LTEXT           "&Font:",IDC_STATIC,7,86,36,8
+    COMBOBOX        IDC_TEXT_FONT,44,84,92,100,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "&Size:",IDC_STATIC,146,86,32,8
+    COMBOBOX        IDC_TEXT_SIZE,180,84,40,120,CBS_DROPDOWN | CBS_AUTOHSCROLL | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "&Color:",IDC_STATIC,7,106,36,8
+    PUSHBUTTON      "",IDC_TEXT_COLOR,44,103,50,14
+    PUSHBUTTON      "&Delete",IDC_DELETE_TEXT,7,129,50,14
+    DEFPUSHBUTTON   "OK",IDOK,149,129,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,203,129,50,14
+END
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO     VERSIONINFO
+  FILEVERSION       1,0,0,1
+  PRODUCTVERSION    1,0,0,1
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+#ifdef _DEBUG
+ FILEFLAGS VS_FF_DEBUG
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "ArtP2000"
+            VALUE "FileDescription", "RibbonPDF - PDF reader"
+            VALUE "FileVersion",     "1.0.0.1"
+            VALUE "InternalName",    "RibbonPDF.exe"
+            VALUE "LegalCopyright", "Copyright (C) 2026 ArtP2000. License: MIT"
+            VALUE "OriginalFilename","RibbonPDF.exe"
+            VALUE "ProductName", "RibbonPDF"
+            VALUE "ProductVersion",  "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 243
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 101
+    END
+
+    IDD_PASSWORD, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 213
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 69
+    END
+
+    IDD_PROPERTIES, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 293
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 223
+    END
+
+    IDD_ATTACHMENTS, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 273
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 163
+    END
+
+    IDD_NOTE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 233
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 143
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDP_OLE_INIT_FAILED       "OLE initialization failed.  Make sure that the OLE libraries are the correct version."
+END
+STRINGTABLE
+BEGIN
+// Non-mac-targeting apps remove the two extra substrings
+    IDR_MAINFRAME           "RibbonPDF\n\nPDF\nPDF Files (*.pdf)\n.pdf\nRibbonPDF.Document\nPDF Document"
+
+END
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "RibbonPDF"
+    AFX_IDS_IDLEMESSAGE     "Ready"
+END
+STRINGTABLE
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+STRINGTABLE
+BEGIN
+    ID_FILE_OPEN            "Open a PDF document\nOpen"
+    ID_FILE_SAVE_AS         "Save the document with comments to a new file\nSave As"
+    ID_FILE_CLOSE           "Close the active document\nClose"
+    ID_FILE_PAGE_SETUP      "Change the printing options\nPage Setup"
+    ID_FILE_PRINT_SETUP     "Change the printer and printing options\nPrint Setup"
+    ID_FILE_PRINT_DIRECT    "Print the active document using current options\nQuick Print"
+    ID_FILE_PRINT           "Print the active document\nPrint"
+    ID_FILE_PRINT_PREVIEW   "Display full pages\nPrint Preview"
+    ID_APP_ABOUT            "Display program information, version number and copyright\nAbout"
+    ID_APP_EXIT             "Quit the application\nExit"
+    ID_FILE_MRU_FILE1       "Open this document"
+    ID_FILE_MRU_FILE2       "Open this document"
+    ID_FILE_MRU_FILE3       "Open this document"
+    ID_FILE_MRU_FILE4       "Open this document"
+    ID_FILE_MRU_FILE5       "Open this document"
+    ID_FILE_MRU_FILE6       "Open this document"
+    ID_FILE_MRU_FILE7       "Open this document"
+    ID_FILE_MRU_FILE8       "Open this document"
+    ID_FILE_MRU_FILE9       "Open this document"
+    ID_FILE_MRU_FILE10      "Open this document"
+    ID_FILE_MRU_FILE11      "Open this document"
+    ID_FILE_MRU_FILE12      "Open this document"
+    ID_FILE_MRU_FILE13      "Open this document"
+    ID_FILE_MRU_FILE14      "Open this document"
+    ID_FILE_MRU_FILE15      "Open this document"
+    ID_FILE_MRU_FILE16      "Open this document"
+    ID_NEXT_PANE            "Switch to the next window pane\nNext Pane"
+    ID_PREV_PANE            "Switch back to the previous window pane\nPrevious Pane"
+    ID_WINDOW_SPLIT         "Split the active window into panes\nSplit"
+    ID_EDIT_COPY            "Copy the selected text to the Clipboard\nCopy"
+    ID_EDIT_FIND            "Find text in the document\nFind"
+    ID_EDIT_SELECT_ALL      "Select all text on the page\nSelect All"
+    ID_VIEW_TOOLBAR         "Show or hide the toolbar\nToggle ToolBar"
+    ID_VIEW_STATUS_BAR      "Show or hide the status bar\nToggle Status Bar"
+END
+
+STRINGTABLE
+BEGIN
+    ID_VIEW_FIRST_PAGE      "Go to the first page\nFirst Page"
+    ID_VIEW_PREV_PAGE       "Go to the previous page\nPrevious Page"
+    ID_VIEW_NEXT_PAGE       "Go to the next page\nNext Page"
+    ID_VIEW_LAST_PAGE       "Go to the last page\nLast Page"
+    ID_VIEW_ZOOM_IN         "Increase the magnification\nZoom In"
+    ID_VIEW_ZOOM_OUT        "Decrease the magnification\nZoom Out"
+    ID_VIEW_ZOOM_ACTUAL     "Show the page at 100% magnification\nActual Size"
+    ID_VIEW_FIT_WIDTH       "Fit the page width to the window\nFit Width"
+    ID_VIEW_FIT_PAGE        "Fit the whole page into the window\nFit Page"
+    ID_VIEW_ROTATE_LEFT     "Rotate the view counterclockwise\nRotate Left"
+    ID_VIEW_ROTATE_RIGHT    "Rotate the view clockwise\nRotate Right"
+    ID_EDIT_FIND_NEXT       "Find the next occurrence of the text\nFind Next"
+    ID_EDIT_FIND_PREV       "Find the previous occurrence of the text\nFind Previous"
+    ID_VIEW_NAVIGATION_PANE "Show or hide the page thumbnails and bookmarks\nNavigation Pane"
+    ID_FILE_PROPERTIES      "Show information about the document\nProperties"
+    ID_FILE_ATTACHMENTS     "Show and save files embedded in the document\nAttachments"
+    ID_ANNOT_HIGHLIGHT      "Highlight the selected text\nHighlight"
+    ID_ANNOT_UNDERLINE      "Underline the selected text\nUnderline"
+    ID_ANNOT_STRIKEOUT      "Strike out the selected text\nStrikeout"
+    ID_ANNOT_NOTE           "Click on a page to add a note\nAdd Note"
+    ID_ANNOT_DELETE         "Delete the selected comment or added text\nDelete"
+    ID_ANNOT_ADD_TEXT       "Click on a page to add text to it. The text becomes part of the page; drag it to move it, double-click it to change it\nAdd Text"
+    ID_VIEW_SMOOTH_SCROLLING "Animate scrolling with the mouse wheel and the keyboard; turn off on slow computers\nSmooth Scrolling"
+    ID_VIEW_SMOOTH_ZOOM     "Animate zooming with Ctrl+wheel and the zoom buttons; turn off on slow computers\nSmooth Zoom"
+    ID_VIEW_PAGE_CACHE      "Memory kept for rendered pages. Less memory means pages are rendered again more often while scrolling\nPage Cache"
+    ID_VIEW_GOTO_PAGE       "Type a page number and press Enter\nGo to Page"
+    ID_VIEW_NIGHT_MODE      "Show pages with a dark background and light text\nNight Mode"
+    ID_VIEW_FAST_RENDERING  "Draw pages without smoothing text, lines and images: much faster on slow computers, but edges look rough\nFast Rendering"
+    ID_VIEW_LANGUAGE        "Language of the program; Automatic follows the Windows language. Takes effect after a restart\nLanguage"
+    ID_VIEW_FULLSCREEN      "Show only the pages, on the whole screen; F11 or Esc returns\nFull Screen"
+    ID_VIEW_SINGLE_PAGE     "Show one page at a time\nSingle Page"
+    ID_VIEW_CONTINUOUS      "Show all pages one below another\nContinuous"
+    ID_VIEW_TWO_PAGES       "Show pages side by side, two at a time\nTwo Pages"
+    ID_FILE_PRINT_CURRENT   "Print the page that is shown now\nPrint Current Page"
+    ID_FILE_PRINT_FIT       "Print pages enlarged or reduced to fit the paper\nFit to Paper"
+    ID_FILE_PRINT_ACTUAL    "Print pages at their real size\nActual Size"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_SCSIZE          "Change the window size"
+    AFX_IDS_SCMOVE          "Change the window position"
+    AFX_IDS_SCMINIMIZE      "Reduce the window to an icon"
+    AFX_IDS_SCMAXIMIZE      "Enlarge the window to full size"
+    AFX_IDS_SCNEXTWINDOW    "Switch to the next document window"
+    AFX_IDS_SCPREVWINDOW    "Switch to the previous document window"
+    AFX_IDS_SCCLOSE         "Close the application"
+    AFX_IDS_SCRESTORE       "Restore the window to normal size"
+    AFX_IDS_SCTASKLIST      "Activate Task List"
+    AFX_IDS_PREVIEW_CLOSE   "Close print preview mode\nCancel Preview"
+END
+
+
+STRINGTABLE
+BEGIN
+    IDS_STATUS_PANE1        "Page: -"
+    IDS_STATUS_PANE2        "Zoom: -"
+    IDS_STATUS_PAGE         "Page %d of %d"
+    IDS_STATUS_ZOOM         "Zoom: %d%%"
+    IDS_EDIT_MENU           "Edit"
+    IDS_PDF_ERR_FORMAT      "Cannot open ""%1"".\nThe file is not a PDF document or it is damaged."
+    IDS_PDF_ERR_SECURITY    "Cannot open ""%1"".\nThe document uses an unsupported security scheme."
+    IDS_PDF_ERR_UNKNOWN     "Cannot open ""%1"".\nAn unknown error occurred while loading the document."
+    IDS_PDF_ERR_TOO_LARGE   "Cannot open ""%1"".\nFiles larger than 4 GB are not supported."
+    IDS_PASSWORD_RETRY      "The password is incorrect. Please try again:"
+    IDS_FIND_NOT_FOUND      "Cannot find ""%1""."
+    IDS_SAVE_SAME_FILE      "The document cannot be saved over the file it was opened from.\nPlease choose another file name."
+    IDS_SAVE_FAILED         "Cannot save ""%1""."
+    IDS_ATTACHMENT_SAVE_FAILED "Cannot save the attachment to ""%1""."
+    IDS_STATUS_SEARCHING    "Searching: page %d of %d (Esc to cancel)"
+    IDS_PAGE_OF             "%d / %d"
+    IDS_FILTER_ALL_FILES    "All Files (*.*)|*.*||"
+    IDS_SIZE_BYTES          "%I64u B"
+    IDS_SIZE_KB             "%.1f KB"
+    IDS_SIZE_MB             "%.1f MB"
+    IDS_ANNOTATED_SUFFIX    " - annotated"
+    IDS_STATUS_PAGE_LABEL   "Page %s (%d of %d)"
+    IDS_PAGE_LABEL_OF       "%s (%d / %d)"
+    IDS_ABOUT_VERSION       "RibbonPDF, Version %u.%u.%u"
+    IDS_LANGUAGE_RESTART    "The new language will be used after RibbonPDF is restarted."
+    IDS_COLOR_OTHER         "More Colors..."
+    IDS_PL_SCALE_ITEMS      "Fit to paper\nActual size"
+    IDS_PL_ORDER_ITEMS      "Across, then down\nDown, then across"
+    IDS_PL_DUPLEX_ITEMS     "One-sided\nTwo-sided, flip on long edge\nTwo-sided, flip on short edge"
+    IDS_MANUAL_DUPLEX_LONG  "The front sides have been sent to the printer.\n\nWhen they are printed, turn the stack over around its long edge and put it back into the paper tray, then click OK to print the back sides."
+    IDS_MANUAL_DUPLEX_SHORT "The front sides have been sent to the printer.\n\nWhen they are printed, turn the stack over around its short edge and put it back into the paper tray, then click OK to print the back sides."
+    IDS_TEXT_FAILED         "The text could not be written to the page.\nCheck that the font ""%1"" is installed in Windows."
+    IDS_LINK_CONFIRM        "The document wants to open:\n\n%1\n\nDo you want to allow this?"
+    IDS_NAV_PANE            "Navigation"
+    IDS_NAV_PAGES           "Pages"
+    IDS_NAV_BOOKMARKS       "Bookmarks"
+    IDS_NO_BOOKMARKS        "This document has no bookmarks"
+END
+
+STRINGTABLE
+BEGIN
+    IDS_PROP_FILE           "File name"
+    IDS_PROP_FOLDER         "Location"
+    IDS_PROP_FILESIZE       "File size"
+    IDS_PROP_TITLE          "Title"
+    IDS_PROP_AUTHOR         "Author"
+    IDS_PROP_SUBJECT        "Subject"
+    IDS_PROP_KEYWORDS       "Keywords"
+    IDS_PROP_CREATOR        "Application"
+    IDS_PROP_PRODUCER       "PDF producer"
+    IDS_PROP_CREATED        "Created"
+    IDS_PROP_MODIFIED       "Modified"
+    IDS_PROP_VERSION        "PDF version"
+    IDS_PROP_PAGES          "Pages"
+    IDS_PROP_PAGESIZE       "Page size"
+    IDS_PROP_TAGGED         "Tagged PDF"
+    IDS_PROP_SECURITY       "Security"
+    IDS_PROP_PRINTING       "Printing"
+    IDS_PROP_COPYING        "Copying text"
+    IDS_PROP_ANNOTATING     "Commenting"
+    IDS_PROP_FORMS          "Forms"
+    IDS_COLUMN_PROPERTY     "Property"
+    IDS_COLUMN_VALUE        "Value"
+    IDS_COLUMN_NAME         "Name"
+    IDS_COLUMN_SIZE         "Size"
+    IDS_VALUE_YES           "Yes"
+    IDS_VALUE_NO            "No"
+    IDS_VALUE_ALLOWED       "Allowed"
+    IDS_VALUE_NOT_ALLOWED   "Not allowed"
+    IDS_VALUE_NONE          "None"
+    IDS_VALUE_ENCRYPTED     "Encrypted (security handler revision %d)"
+    IDS_VALUE_PAGESIZE      "%.1f x %.1f mm (%.2f x %.2f in)"
+    IDS_VALUE_FILESIZE      "%s (%s bytes)"
+    IDS_VALUE_FORM_ACRO     "AcroForm"
+    IDS_VALUE_FORM_XFA      "XFA"
+END
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Ribbon
+//
+
+IDR_RIBBON             RT_RIBBON_XML           "res\\ribbon.mfcribbon-ms"
+
+#endif
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#include "res\\RibbonPDF.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"      // Standard components
+#include "afxprint.rc"  // printing/print preview resources
+#if !defined(_AFXDLL)
+#include "afxribbon.rc"        // MFC ribbon and control bar resources
+#endif
+#endif
+#endif    // not APSTUDIO_INVOKED

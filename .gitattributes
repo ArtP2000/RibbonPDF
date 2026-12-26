@@ -1,0 +1,22 @@
+* text=auto
+
+# Preserve line endings for Visual Studio files and Windows resources.
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+RibbonPDF.rc text eol=crlf
+
+# Preserve the original bytes of the UTF-16 resource files.
+RibbonPDFRUS.rc -text
+res/RibbonPDF.rc2 -text
+
+*.md text eol=lf
+*.mfcribbon-ms text eol=lf
+*.nsi text eol=lf
+
+# Bundled libraries and image assets
+*.dll binary
+*.lib binary
+*.bmp binary
+*.ico binary
+*.png binary
